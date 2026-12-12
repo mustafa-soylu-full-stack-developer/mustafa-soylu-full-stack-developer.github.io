@@ -1,0 +1,19 @@
+{
+  "name": "Mustafa SOYLU",
+  "short_name": "MustafaSoylu",
+  "description": "Mustafa SOYLU — SYL Programming Language creator. Full Stack Developer. Open source, humanitarian software.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#00d4ff",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
